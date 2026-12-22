@@ -1,0 +1,9 @@
+AddonId: FelipeHornink_AbrirUltimos
+Packages:
+  - Version: 1.1
+    RequiredApiVersion: 6.0.0
+    ReleaseDate: 2026-12-21
+    PackageUrl: https://github.com/FelipeHornink/playnite-abrir-ultimos/releases/download/v1.1/FelipeHornink_AbrirUltimos_1_1.pext
+    Changelog:
+      - Configurable filter preset name, with fallback to the first preset containing "Ultimos" or "Recent".
+      - New stable add-on Id, icon, README and MIT license.

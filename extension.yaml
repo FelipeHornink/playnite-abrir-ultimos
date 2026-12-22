@@ -1,7 +1,10 @@
-Id: LaserAbrirUltimos
+Id: FelipeHornink_AbrirUltimos
 Name: Abrir em Ultimos jogados
-Author: LaserPC-Bot
-Version: 1.0
-Module: LaserAbrirUltimos.psm1
+Author: FelipeHornink
+Version: 1.1
+Module: AbrirUltimos.psm1
 Type: Script
-Functions:
+Icon: icon.png
+Links:
+  - Name: GitHub
+    Url: https://github.com/FelipeHornink/playnite-abrir-ultimos
